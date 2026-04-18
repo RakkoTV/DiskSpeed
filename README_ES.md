@@ -8,8 +8,9 @@ Programa profesional para medir velocidad de discos, estilo CrystalDiskMark.
 ![Python](https://img.shields.io/badge/Python-3.8%2B-blue.svg)
 ![Platform](https://img.shields.io/badge/Platform-Windows-blue.svg)
 
-## 🆕 Características
+## 🆕 Características v3.0
 
+### Características Principales
 - ✅ **Motor win32file** - Usa APIs de Windows de bajo nivel
 - ✅ **FILE_FLAG_WRITE_THROUGH** - Escritura directa al disco físico
 - ✅ **FILE_FLAG_NO_BUFFERING** - Lectura sin caché del sistema
@@ -18,6 +19,13 @@ Programa profesional para medir velocidad de discos, estilo CrystalDiskMark.
 - ✅ **Flush de caché** entre pasadas para mayor precisión
 - ✅ **Dos modos**: Secuencial (1MB) y Aleatorio 4K
 - ✅ **Tamaños**: 100 MB, 500 MB, 1 GB, 2 GB, 4 GB, 8 GB
+
+### Nuevas en v3.0
+- 📥 **Exportar a CSV** - Exporta resultados de test a archivo CSV
+- ℹ️ **Información del Disco** - Ver modelo, firmware, serial, interfaz
+- 📊 **Gráficos Visuales** - Gráficos de barras comparando velocidades
+- 🗂️ **Interfaz con Pestañas** - Pestañas separadas para Test, Info y Gráficos
+- 🔄 **Auto-actualización** - Actualiza info del disco con un clic
 
 ## Comparación con CrystalDiskMark
 

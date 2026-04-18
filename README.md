@@ -8,8 +8,9 @@ Professional disk speed test program, CrystalDiskMark style.
 ![Python](https://img.shields.io/badge/Python-3.8%2B-blue.svg)
 ![Platform](https://img.shields.io/badge/Platform-Windows-blue.svg)
 
-## 🆕 Features
+## 🆕 v3.0 Features
 
+### Core Features
 - ✅ **win32file engine** - Uses low-level Windows APIs
 - ✅ **FILE_FLAG_WRITE_THROUGH** - Direct physical disk write
 - ✅ **FILE_FLAG_NO_BUFFERING** - Read without system cache
@@ -18,6 +19,13 @@ Professional disk speed test program, CrystalDiskMark style.
 - ✅ **Cache flush** between passes for accuracy
 - ✅ **Two modes**: Sequential (1MB) and Random 4K
 - ✅ **Sizes**: 100 MB, 500 MB, 1 GB, 2 GB, 4 GB, 8 GB
+
+### New in v3.0
+- 📥 **CSV Export** - Export test results to CSV file
+- ℹ️ **Disk Information** - View model, firmware, serial, interface
+- 📊 **Visual Charts** - Bar charts comparing disk speeds
+- 🗂️ **Tabbed Interface** - Separate tabs for Test, Info, and Charts
+- 🔄 **Auto-refresh** - Refresh disk info with one click
 
 ## Comparison with CrystalDiskMark
 
