@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# PyInstaller
+build/
+dist/*.exe
+*.spec
+
+# Temporales
+*.tmp
+*.old
+*.old2
+*.old3
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Claude
+.claude/
+
+# Capturas de pantalla (pueden contener info personal)
+*.png
+*.jpg
+*.jpeg
+
+# Descargas
+fio.zip
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
