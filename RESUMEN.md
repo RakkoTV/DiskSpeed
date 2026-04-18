@@ -1,4 +1,4 @@
-# Test de Velocidad de Disco - Resumen del Proyecto
+# PruebaVelocidadDisco - Resumen del Proyecto
 
 ## 📋 Archivos Disponibles
 

@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 # -*- coding: utf-8 -*-
 """
-Test de Velocidad de Disco Pro - Versión Mejorada con win32file
+PruebaVelocidadDisco - Versión Mejorada con win32file
  Usa APIs de Windows de bajo nivel para resultados más precisos como CrystalDiskMark
 """
 
@@ -49,7 +49,7 @@ class DiskSpeedTestPro:
 
     def __init__(self, root):
         self.root = root
-        self.root.title("Test de Velocidad de Disco Pro v2.0 - CrystalDiskMark Style")
+        self.root.title("PruebaVelocidadDisco v2.0 - CrystalDiskMark Style")
         self.root.geometry("900x750")
         self.root.resizable(False, False)
 
@@ -71,7 +71,7 @@ class DiskSpeedTestPro:
 
         tk.Label(
             header_frame,
-            text="⚡ TEST DE VELOCIDAD DE DISCO PRO ⚡",
+            text="⚡ PRUEBA VELOCIDAD DISCO ⚡",
             font=("Segoe UI", 18, "bold"),
             bg="#1a237e", fg="white"
         ).pack(pady=(15, 5))

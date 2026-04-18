@@ -1,4 +1,4 @@
-# Changelog - Test de Velocidad de Disco
+# Changelog - PruebaVelocidadDisco
 
 ## v2.0 - 18/04/2026
 

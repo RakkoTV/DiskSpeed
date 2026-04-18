@@ -68,7 +68,7 @@ FlushFileBuffers.argtypes = [wintypes.HANDLE]
 class DiskSpeedTestApp:
     def __init__(self, root):
         self.root = root
-        self.root.title("Test de Velocidad de Disco Pro - CrystalDiskMark Style")
+        self.root.title("PruebaVelocidadDisco - CrystalDiskMark Style")
         self.root.geometry("850x700")
         self.root.resizable(False, False)
 
@@ -84,7 +84,7 @@ class DiskSpeedTestApp:
         # Título
         title_label = tk.Label(
             self.root,
-            text="⚡ Test de Velocidad de Disco Pro ⚡",
+            text="⚡ PruebaVelocidadDisco ⚡",
             font=("Arial", 16, "bold"),
             fg="#1976D2"
         )

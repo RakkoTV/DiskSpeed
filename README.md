@@ -1,8 +1,12 @@
-# Test de Velocidad de Disco Pro v2.0
+# PruebaVelocidadDisco
 
 Programa profesional para medir velocidad de discos, estilo CrystalDiskMark.
 
-## 🆕 Mejoras en v2.0
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+![Python](https://img.shields.io/badge/Python-3.8%2B-blue.svg)
+![Platform](https://img.shields.io/badge/Platform-Windows-blue.svg)
+
+## 🆕 Características
 
 - ✅ **Motor win32file** - Usa APIs de Windows de bajo nivel
 - ✅ **FILE_FLAG_WRITE_THROUGH** - Escritura directa al disco físico
@@ -13,9 +17,9 @@ Programa profesional para medir velocidad de discos, estilo CrystalDiskMark.
 - ✅ **Dos modos**: Secuencial (1MB) y Aleatorio 4K
 - ✅ **Tamaños**: 100 MB, 500 MB, 1 GB, 2 GB, 4 GB, 8 GB
 
-## Diferencias con CrystalDiskMark
+## Comparación con CrystalDiskMark
 
-| Característica | CrystalDiskMark | DiskSpeedTestPro v2.0 |
+| Característica | CrystalDiskMark | PruebaVelocidadDisco |
 |----------------|-----------------|----------------------|
 | API | Windows DeviceIoControl | Python win32file + flags |
 | Tamaños | 1GB, 4GB, etc. | Mismos tamaños |
@@ -24,30 +28,45 @@ Programa profesional para medir velocidad de discos, estilo CrystalDiskMark.
 | Resultados | MB/s | ✅ MB/s estándar |
 | Modos | Seq, Rnd4K | ✅ Seq, Rnd4K |
 
-## Mejoras de Precisión
+## Instalación
 
-La versión 2.0 implementa:
+### Desde código fuente:
 
-1. **win32file.CreateFile** con flags especiales:
-   - `GENERIC_WRITE` / `GENERIC_READ` - Acceso directo
-   - `FILE_FLAG_WRITE_THROUGH` - Escritura física sin caché
-   - `FILE_FLAG_NO_BUFFERING` - Lectura directa del disco
+```bash
+git clone https://github.com/RakkoTV/DiskSpeed.git
+cd DiskSpeed
+pip install -r requirements.txt
+python disk_speed_test_pro.py
+```
 
-2. **Patrón de datos aleatorio** - `os.urandom()` para evitar compresión
+### Requerimientos:
 
-3. **Alineación óptima** - Chunks de 1MB para secuencial, 4KB para aleatorio
+- Windows 10/11
+- Python 3.8+
+- pywin32 (incluido en requirements.txt)
 
-4. **Promedio estadístico** - Descarta min/max como CrystalDiskMark
+## Uso
 
-## Recomendaciones
+### Opción 1: Ejecutable (Recomendado)
+
+```
+dist\PruebaVelocidadDisco.exe
+```
+
+### Opción 2: Python
+
+```bash
+python disk_speed_test_pro.py
+```
+
+### Configuración Recomendada:
 
 Para resultados comparables con CrystalDiskMark:
 
-1. **Usa 1 GB o más** de tamaño de prueba
-2. **Usa 5 pasadas** para promedio preciso
-3. **Usa modo Secuencial** para pruebas estándar
-4. **Cierra todos los programas** antes de testear
-5. **No muevas el mouse** durante la prueba
+- **Tamaño**: 1 GB
+- **Pasadas**: 5
+- **Método**: Secuencial
+- **Preparación**: Cierra todos los programas antes de testear
 
 ## Clasificación de Discos
 
@@ -61,29 +80,28 @@ Para resultados comparables con CrystalDiskMark:
 | HDD 7200 RPM | > 80 MB/s |
 | HDD 5400 RPM | < 80 MB/s |
 
-## Uso
+## Compilar Ejecutable
 
-1. Ejecuta `dist/DiskSpeedTestPro.exe`
-2. Selecciona **tamaño de prueba** (1 GB recomendado)
-3. Selecciona **número de pasadas** (5 recomendado)
-4. Selecciona **método** (Secuencial o Aleatorio)
-5. Clic en **INICIAR TEST COMPLETO**
-6. Espera a que se analicen todos los discos
-
-## Archivo Ejecutable
-
-```
-D:\Proyectos\Velocidad Disco\dist\DiskSpeedTestPro.exe
+```bash
+pip install -r requirements.txt
+pyinstaller --onefile --windowed --name "PruebaVelocidadDisco" disk_speed_test_pro.py
 ```
 
-## Requerimientos
+O usa el script:
+```bash
+compilar_exe.bat
+```
 
-- Windows 10/11
-- pywin32 (incluido en el ejecutable)
-- Al menos 1.3x el espacio del tamaño de prueba
+## Licencia
 
-## Notas Importantes
+Este proyecto está bajo la Licencia MIT - ver [LICENSE](LICENSE) para detalles.
 
-Este programa usa **win32file con flags especiales** para acceder al disco de forma más directa. Los resultados deberían estar mucho más cerca de CrystalDiskMark que la versión anterior.
+## Autor
 
-Aunque CrystalDiskMark usa DeviceIoControl directamente en C++, esta versión Python se aproxima mucho usando las APIs de Windows disponibles.
+**RakkoTV** - [GitHub](https://github.com/RakkoTV)
+
+## Agradecimientos
+
+- Inspirado en [CrystalDiskMark](https://crystalmark.info/en/software/crystaldiskmark/)
+- Usa [pywin32](https://github.com/mhammond/pywin32) para APIs de Windows
+- Usa [psutil](https://github.com/giampaolo/psutil) para información del sistema
