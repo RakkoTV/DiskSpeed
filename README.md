@@ -1,5 +1,7 @@
 # PruebaVelocidadDisco
 
+[English](README_EN.md) | Español
+
 Programa profesional para medir velocidad de discos, estilo CrystalDiskMark.
 
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
